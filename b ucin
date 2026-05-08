@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Fajril ❤️ Livia</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: white;
+    }
+    .container {
+      margin-top: 15%;
+    }
+    h1 {
+      font-size: 50px;
+    }
+    p {
+      font-size: 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: white;
+      color: #ff6b81;
+      font-size: 16px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ffe0e6;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Fajril ❤️ Livia</h1>
+  <p id="text">
+    dari sekian banyak orang, kenapa harus kamu yang bikin dunia jadi beda
+  </p>
+  <button onclick="ubahText()">klik ini</button>
+</div>
+
+<script>
+function ubahText() {
+  document.getElementById("text").innerHTML =
+  "ga harus jadi yang sempurna, cukup jadi yang selalu ada buat dia aja";
+}
+</script>
+
+</body>
+</html>
